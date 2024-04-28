@@ -1,8 +1,8 @@
-Anthony Apostol
+Anthony Apostol and
 KCMalinda Hlordsz
 --------------------
 
-### Welcome to the SYS-265-Network-Project wiki!
+### Welcome to the SYS-265-Network-Project wiki! [April 2024]
 The project is going to show the process of installing IPFS.
 
 For further information based on this installation (and sources used): https://docs.google.com/document/d/1CPmQF5zyoC6lTuB6H6kB81iuWd6M9FMledmoYL0ou-o/edit?usp=sharing
