@@ -2,6 +2,8 @@
 Click the link attached for steps: [Connect The Ubuntu Machine (mgmt02](https://docs.google.com/document/d/1CPmQF5zyoC6lTuB6H6kB81iuWd6M9FMledmoYL0ou-o/edit?usp=sharing)
 
 
+***
+
 ## Docker Setup:
 
 * sudo apt update
@@ -23,6 +25,9 @@ Click the link attached for steps: [Connect The Ubuntu Machine (mgmt02](https://
 * sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 * sudo chmod +x /usr/local/bin/docker-compose
 * docker-compose --version
+
+***
+
 
 ## Install the Apache Web Server:
 
@@ -106,3 +111,5 @@ curl “http://127.0.0.1:8080/ipfs/<CID>”
 <img width="614" alt="Screen Shot 2024-05-03 at 11 03 22 PM" src="https://github.com/kcmalinda/SYS-265-Network-Project/assets/70920308/00797d86-6f60-48a6-ad21-84ac920547fa">
 
 
+
+***
