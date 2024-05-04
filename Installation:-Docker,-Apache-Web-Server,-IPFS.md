@@ -1,5 +1,5 @@
-**Before continuing, make sure you are able to SSH into the Ubuntu Machine
-Click the link attached for steps: [Connect The Ubuntu Machine (mgmt(](https://docs.google.com/document/d/1CPmQF5zyoC6lTuB6H6kB81iuWd6M9FMledmoYL0ou-o/edit?usp=sharing)
+**Before continuing, make sure you can SSH into the Ubuntu Machine
+Click the link attached for steps: [Connect The Ubuntu Machine (mgmt02](https://docs.google.com/document/d/1CPmQF5zyoC6lTuB6H6kB81iuWd6M9FMledmoYL0ou-o/edit?usp=sharing)
 
 
 ## Docker Setup:
